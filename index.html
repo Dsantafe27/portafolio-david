@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>David Felipe Santafe — Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">David Santafe</a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-card glass">
+        <img src="img/foto.jpg" alt="Foto de David Felipe Santafe" class="hero-avatar">
+        <div class="hero-info">
+          <h1>David Felipe <span class="accent">Santafé</span></h1>
+          <p class="tagline">Estudiante de Ingeniería de Software — Desarrollador web en formación</p>
+          <p class="meta">Correo: <a href="mailto:felipesantafesanchez@gmail.com">felipesantafesanchez@gmail.com</a></p>
+          <div class="hero-cta">
+            <a class="btn" href="experiencia.html">Ver mi trayectoria</a>
+            <a class="btn ghost" href="proyectos.html">Ver proyectos</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="overview card glass">
+        <h2>Resumen profesional</h2>
+        <p>Apasionado por interfaces limpias, experiencia de usuario y soluciones front-end. Busco oportunidades para aplicar y ampliar mis conocimientos en HTML, CSS, JavaScript y control de versiones con GitHub.</p>
+
+        <div class="skills-compact">
+          <div class="skill">
+            <label>HTML</label>
+            <div class="mini-bar"><span style="width:90%"></span></div>
+          </div>
+          <div class="skill">
+            <label>CSS / Diseño</label>
+            <div class="mini-bar"><span style="width:85%"></span></div>
+          </div>
+          <div class="skill">
+            <label>JavaScript</label>
+            <div class="mini-bar"><span style="width:70%"></span></div>
+          </div>
+        </div>
+
+        <div class="links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://felipesantafesanchez.github.io/" target="_blank" rel="noopener noreferrer">Sitio (GitHub Pages)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cards-grid">
+      <article class="card glass">
+        <h3>Proyectos destacados</h3>
+        <p>Pequeñas apps y páginas estáticas que demuestran conocimientos prácticos.</p>
+        <div class="card-row">
+          <div class="mini-card">
+            <img src="img/proyecto1.jpg" alt="Miniatura proyecto" onerror="this.style.display='none'">
+            <h4>Proyecto Web Personal</h4>
+            <p class="muted">HTML • CSS • JS</p>
+          </div>
+          <div class="mini-card">
+            <div class="icon-circle">JS</div>
+            <h4>Interacciones</h4>
+            <p class="muted">DOM, fetch, validación</p>
+          </div>
+        </div>
+        <a href="proyectos.html" class="link-inline">Ver todos los proyectos →</a>
+      </article>
+
+      <aside class="card glass">
+        <h3>Contacto rápido</h3>
+        <p>Si buscas contactar a David, puedes usar el formulario o el correo.</p>
+        <p><strong>Email:</strong> <a href="mailto:felipesantafesanchez@gmail.com">felipesantafesanchez@gmail.com</a></p>
+        <a href="contacto.html" class="btn small">Enviar mensaje</a>
+      </aside>
+    </section>
+
+    <section class="table-section card glass">
+      <h2 class="section-title">Experiencia resumida</h2>
+      <table class="experience-table" aria-describedby="experiencia-desc">
+        <caption id="experiencia-desc">Tabla con empleo, rol y periodo</caption>
+        <thead>
+          <tr><th>Empresa / Proyecto</th><th>Rol</th><th>Periodo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Proyecto universitario</td><td>Frontend</td><td>2024 - Presente</td></tr>
+          <tr><td>Practica personal</td><td>Desarrollador</td><td>2023</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 — David Felipe Santafé</p>
+      <p class="muted">Sitio creado como actividad académica — Fundación Universitaria Compensar</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

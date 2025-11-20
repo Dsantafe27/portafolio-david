@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto — David Santafé</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">David Santafé</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="experiencia.html">Experiencia</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="section-head">
+      <h1>Contacto</h1>
+      <p class="muted">Escríbeme — responderé lo antes posible.</p>
+    </header>
+
+    <section class="contact-grid card glass">
+      <form id="contactForm" class="contact-form" aria-label="Formulario de contacto">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" required>
+
+        <label for="email">Correo</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit" class="btn">Enviar mensaje</button>
+
+        <p id="formAlert" role="status" aria-live="polite" class="muted" style="margin-top:.6rem"></p>
+      </form>
+
+      <div class="contact-side">
+        <h3>Información</h3>
+        <p><strong>Email:</strong> <a href="mailto:felipesantafesanchez@gmail.com">felipesantafesanchez@gmail.com</a></p>
+        <p><strong>Ubicación:</strong> Bogotá, Colombia</p>
+        <h4>Horario</h4>
+        <p class="muted">Lun - Vie, 9:00 - 18:00</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 — David Felipe Santafé</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
